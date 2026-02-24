@@ -1,0 +1,23 @@
+{
+  "anthropic": {
+    "apiKey": "sk-ant-api03-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+    "baseUrl": "https://api.anthropic.com/v1"
+  },
+  "telegram": {
+    "botToken": "123456789:ABCdefGHIjklMNOpqrsTUVwxyz",
+    "defaultGroupId": "-1001234567890"
+  },
+  "paths": {
+    "claude": "/usr/bin/claude",
+    "openclaw": "/usr/bin/openclaw",
+    "scripts": "~/.claude/scripts",
+    "hooks": "~/.claude/hooks",
+    "results": "/home/ubuntu/clawd/data/claude-code-results"
+  },
+  "environment": {
+    "ANTHROPIC_API_KEY": "sk-ant-api03-...",
+    "ANTHROPIC_BASE_URL": "https://api.anthropic.com/v1",
+    "TELEGRAM_BOT_TOKEN": "123456789:ABC...",
+    "OPENCLAW_GATEWAY": "http://127.0.0.1:18789"
+  }
+}
